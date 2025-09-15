@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,user-scalable=0" />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Meu 3º Projeto HTML</title>
+</head>
+<body>
+    <div class="nao_recebe">
+        <span>Bem-vindo ao site de cadastro do seu Pet!</span>
+        <span class="icone">
+            <a href=""><img src="assets/imagens/Captura de tela 2025-09-04 130351.png"></a>
+            <a href=""><img src="assets/imagens/png-clipart-facebook-logo-computer-icons-facebook-leaf-text.pn.png"></a>
+            <a href=""><img src="assets/imagens/Captura de tela 2025-09-04 125.png"></a>
+            <a href=""><img src="assets/imagens/Captura de t.png"></a>
+        </span>
+    </div>
+    <header>
+        <img src="assets/imagens/pngtree-dog-logo-images-animal-design-vector-png-image_14644445.png" alt="Logo" class="logo-header">
+        <div class="title"><p>Patas<br> & <br>Cia</p></div>
+        <div class="menu">
+            <nav>
+                <ul>
+                    <li ><a href="">Home</a></li>
+                    <li class="active"><a href="">Cadastro de pet</a></li>
+                    <li><a href="">Serviços</a></li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">Dicas e cuidados com o pet</a></li>
+                    <li><a href="">CONTACT</a></li>
+                    <li class="entrar"><a href="">Acessar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="banner">
+        <div class="banner_container">
+            <img src="assets/imagens/como-adestrar-cachorro-filhote-scaled.webp" alt="Banner" class="imagem_banner">
+            <img src="assets/imagens/qr-code-plus.png" alt="QR Code" class="qr_code">
+            <div class="texto_no_meio">
+                <h1>Aqui você pode cadastrar seu animal de estimação de forma gratuita</h1>
+            </div>
+        </div>
+        <div class="fundo_externo">
+            <div class="titulo_cadastro">
+                <h1>Cadastro do seu Pet </h1>
+                <h2>Cadastre seu pet em nosso sistema</h2>
+            </div>
+            <section class="outros"><div class="imagem_esquerda"><img src="assets/imagens/output-onlinepngtools (1).png"></div></section>
+            <section class="folha_de_cadastro">
+                    <h2>Identificação do Animal</h2>
+                    <form>
+                        <label class="label_nome_do_animal"><i class="fa fa-paw"></i>Nome do Animal</label><br>
+                        <input type="text" class="nome_do_animal" required placeholder="Digite o nome" required><br><br>
+
+                        <label class="label_numero_de_registro"><i class="fa-solid fa-microchip"></i>Número de registro/microchip (se tiver)</label><br>
+                        <input type="text" class="numero_de_registro_microchip" placeholder="Digite o numero de registro"><br><br>
+
+                        <label class="label_foto_do_animal"><i class="fa-solid fa-photo-film"></i>Foto do animal</label><br>
+                        <input type="file" class="foto_do_animal" accept="image/*" required><br><br>
+
+                        <label class="label_especie"><i class="fa-solid fa-dna"></i></i>Espécie</label><br>
+                        <input type="text" class="especie" required placeholder="ex: Cachorro, Gato, Pássaro, Coelho, etc..." ><br><br>
+
+                        <label class="label_raça"><i class="fa-solid fa-tag"></i>Raça</label><br>
+                        <input type="text" class="raça" required placeholder="ex: Labrador, Australiano, Persa, etc..." ><br><br>
+
+                        <div class="mb-3">
+                            <label class="form-label">Sexo</label><br>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="sexo" value="macho" id="sexoMacho">
+                                <label class="form-check-label" for="sexoMacho">Macho</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="sexo" value="femea" id="sexoFemea">
+                                <label class="form-check-label" for="sexoFemea">Fêmea</label>
+                            </div>
+                        </div><br>
+
+                        <label class="form-label"><i class="fa fa-calendar"></i>Data de Nascimento</label><br>
+                        <input type="date" class="form-control" required><br><br>
+
+                        <label class="label_cor_pelagem"><i class="fa-solid fa-brush"></i>Cor/Pelagem</label><br>
+                        <input type="text" class="cor_pelagem" placeholder="ex: Preto, Branco, Dourado, Vermelho, etc..."><br><br>
+
+                        <label class="label_peso_atual"><i class="fa-solid fa-weight-scale"></i>Peso atual</label><br>
+                        <input type="number" class="peso_atual" name="peso" placeholder="ex: 5.5" min="0" step="0.1" required><br><br>
+                    </form>
+                    <h2>Saúde e Histórico</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Castrado?</label><br>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="cadastro" value="sim" id="sim">
+                                <label class="form-check-label" for="sim">Sim</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="cadastro" value="nao" id="nao">
+                                <label class="form-check-label" for="nao">Não</label>
+                            </div>
+                        </div><br>
+
+                        <div class="mb-3">
+                            <label class="form-label"><i class="fa-solid fa-syringe"></i>Vacinação em dia?</label><br>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="vacinação_em_dia" value="sim" id="sim1">
+                                <label class="form-check-label" for="sim1">Sim</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="vacinação_em_dia" value="nao" id="nao2">
+                                <label class="form-check-label" for="nao2">Não</label>
+                            </div>
+                        </div><br>
+
+                        <label class="form-label"><i class="fa-solid fa-calendar-days"></i>Data da última vacinação</label><br>
+                        <input type="date" class="form-control"><br><br>
+
+                        <div class="mb-3">
+                            <label class="form-label">Vermifugado?</label><br>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="vacinação_em_dia" value="sim" id="sim3">
+                                <label class="form-check-label" for="sim1">Sim</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="vacinação_em_dia" value="nao" id="nao3">
+                                <label class="form-check-label" for="nao2">Não</label>
+                            </div>
+                        </div><br>
+
+                        <label class="label_alergias"><i class="fa-solid fa-head-side-cough"></i>Alergias</label><br>
+                        <textarea class="alergias" rows="4" cols="50" required placeholder="ex: Alergias alimentares, Alergias ambientais, Alergias de contato, etc..."></textarea><br><br>
+
+                        <label class="label_doenças_crônicas"><i class="fa-solid fa-stethoscope"></i>Doenças crônicas</label><br>
+                        <textarea class="doenças_crônicas" rows="4" cols="50" required placeholder="ex: problema cardíaco, diabetes, etc..."></textarea><br><br>
+
+                        <label class="label_medicações_em_uso"><i class="fa-solid fa-pills"></i>Medicações em uso</label><br>
+                        <textarea class="medicações_em_uso" rows="4" cols="50" required placeholder="ex: Antiparasitários, Anti-inflamatórios e analgésicos, Antibióticos, etc..."></textarea><br><br>
+
+                        <label class="label_observações_adicionais"><i class="fa-regular fa-comment"></i>Observações adicionais</label><br>
+                        <textarea class="observações_adicionais" rows="4" cols="50" placeholder="ex: Digite aqui observações sobre o pet (ex: comportamento, cuidados especiais, etc...)"></textarea><br><br>
+                    </form>
+                    <h2>Informações do Tutor (Dono)</h2>
+                    <form>
+                        <label class="label_nome_do_tutor"><i class="fa-solid fa-circle-user"></i>Nome do tutor</label><br>
+                        <input type="text" class="nome_do_tutor" required placeholder="Digite o nome"><br><br>
+
+                        <label class="cpf"><i class="fa-solid fa-id-card"></i>CPF</label><br>
+                        <input type="text" class="cpf" placeholder="000.000.000-00" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" inputmode="numeric" required><br><br>
+
+                        <label class="label_telefone"><i class="fa-solid fa-phone"></i>Telefone</label><br>
+                        <input type="text" class="telefone" placeholder="(00)00000-0000" pattern="\d{2}\\d{5}\-\d{4}" inputmode="numeric" required><br><br>
+
+                        <label class="label_e_mail"><i class="fa-solid fa-envelope-open"></i>E-mail</label><br>
+                        <input type="email" class="e_mail"  placeholder="exemplo@dominio.com" required><br><br>
+
+                        <div class="endereco">
+                            <label class="label_endereco"><i class="fa-solid fa-house"></i> Endereço completo</label>
+                            <div class="campos_endereco">
+                                <input type="text" name="rua" placeholder="Rua" required>
+                                <input type="text" name="numero" placeholder="Número" required>
+                                <input type="text" name="bairro" placeholder="Bairro" required>
+                            </div>
+                        </div>
+                    </form>
+                    <h2>Outros</h2>
+                    <form>
+                        <label class="label_plano_de_saude"><i class="fa-solid fa-heart-circle-plus"></i>Plano de saúde pet (se tiver)</label><br>
+                        <input type="text" class="plano_de_saude" placeholder="Digite o plano de saúde"><br><br>
+
+                        <label class="form-label"><i class="fa-solid fa-calendar-week"></i>Data da primeira consulta</label><br>
+                        <input type="date" class="form-control"><br><br>
+
+                        <label class="label_veterinário_responsável"><i class="fa-solid fa-user-doctor"></i>Veterinário responsável (caso tenha clínica junto)</label><br>
+                        <input type="text" class="veterinário_responsável" placeholder="Digite o nome da veterinário responsável "><br><br>
+
+                        <label class="label_histórico_de_atendimentos"><i class="fa-solid fa-notes-medical"></i>Histórico de atendimentos</label><br>
+                        <textarea class="histórico_de_atendimentos" rows="4" cols="50" required placeholder="ex: lista de consultas/exames já feitos"></textarea><br><br>
+
+                        <div class="botao">
+                            <button type="submit">Cadastrar</button>
+                        </div>
+                    </form>
+            </section>
+            <section class="outros"><div class="imagem_direita"><img src="assets/imagens/output-onlinepngtools (1).png"></div></section>
+        </div>
+    </section>
+    <div class="faixa_branca"></div>
+    <footer>
+        <div class="final">
+            <div class="apoio">Apoiadores</div>
+            <div class="logo_apoio">
+                <a href=""><img src="assets/imagens/Eu mesmo (1).png"></a>
+            </div>
+            <div class="linha"></div>
+            <div class="final1">
+                <div class="imagem_final">
+                    <img src="assets/imagens/Design sem nome.png">
+                </div>
+
+                <div class="titulo_final">
+                    <div class="info">Informações</div>
+                    <div class="botao_final">
+                        <a href="">Fale Conosco</a>
+                    </div><br>
+                    <div class="botao_final">
+                        <a href="">Política de Privacidade</a>
+                    </div>
+                </div>
+                <div class="contato">
+                    <div class="parte">Contato</div><br>
+                        <div class="contato_final">
+                            <a href=""><i class="fa-solid fa-envelope"></i>kaiogustavo@gmail.com</a>
+                        </div><br>
+                        <div class="endereço">
+                            Rua das Estrelas,742,Sala 2909 - Jardim dos Sonhos - Luminar - Solária - CEP 99999-999
+                        </div><br>
+                        <div class="imagem_final1">
+                            <a href=""><img src="assets/imagens/Design sem nome (2).png" class="imagem-normal">
+                                <img src="assets/imagens/1.png" class="imagem-hover">
+                            </a>
+                            <a href=""><img src="assets/imagens/Design sem nome (2).png1.png" class="imagem-normal">
+                                <img src="assets/imagens/4.png" class="imagem-hover">
+                            </a>
+                            <a href=""><img src="assets/imagens/Design sem nome 2.png" class="imagem-normal">
+                                <img src="assets/imagens/Design sem nome (5).png" class="imagem-hover">
+                            </a>
+                            <a href=""><img src="assets/imagens/Design sem nome (2).png3.png" class="imagem-normal">
+                                <img src="assets/imagens/2.png" class="imagem-hover">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            <div class="parte_final">
+                <div class="fim">2025 Copyright © Patas & Cia. Todos os direitos reservados a <a href="">Kaio Gustavo</a>.</div>
+            </div>
+        </div>
+
+
+    </footer>
+</body>
+</html>
